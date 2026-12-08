@@ -18,10 +18,10 @@
     "db:migrate:remote": "wrangler d1 migrations apply concursos-py --remote"
   },
   "devDependencies": {
-    "@cloudflare/workers-types": "5.20261129.1",
+    "@cloudflare/workers-types": "5.20261203.1",
     "@types/node": "22.20.7",
     "typescript": "5.9.3",
     "vitest": "5.1.2",
-    "wrangler": "4.170.0"
+    "wrangler": "4.171.0"
   }
 }
